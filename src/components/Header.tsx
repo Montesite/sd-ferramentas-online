@@ -34,7 +34,7 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <button onClick={() => scrollToSection("hero")} className="flex items-center gap-3 hover:opacity-80 transition-opacity">
-            <img src={logo} alt="SD FERRAMENTAS" className="h-26 w-auto" />
+            <img src={logo} alt="SD FERRAMENTAS" className="h-16 w-auto" />
             <span className="text-xl font-bold text-foreground hidden sm:block">
               SD FERRAMENTAS
             </span>
