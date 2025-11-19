@@ -12,6 +12,8 @@ import {
   DialogContent,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { Button } from "@/components/ui/button";
+import { MessageCircle } from "lucide-react";
 import Autoplay from "embla-carousel-autoplay";
 
 import marteleteBosch from "@/assets/products/martelete-bosch.webp";
@@ -100,19 +102,53 @@ const Gallery = () => {
           <CarouselPrevious className="hidden md:flex" />
           <CarouselNext className="hidden md:flex" />
         </Carousel>
+
+        <div className="text-center mt-8">
+          <Button
+            size="lg"
+            asChild
+            className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
+          >
+            <a
+              href="https://wa.me/5528999424798?text=Olá! Gostaria de saber mais sobre os produtos."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle className="mr-2 h-5 w-5" />
+              Entre em contato para saber mais
+            </a>
+          </Button>
+        </div>
       </div>
 
       <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
         <DialogContent className="max-w-4xl p-0">
           <DialogTitle className="sr-only">{selectedAlt}</DialogTitle>
-          <div className="relative w-full h-[80vh] flex items-center justify-center bg-background p-4">
-            {selectedImage && (
-              <img
-                src={selectedImage}
-                alt={selectedAlt}
-                className="max-w-full max-h-full object-contain"
-              />
-            )}
+          <div className="relative w-full flex flex-col items-center justify-center bg-background p-4">
+            <div className="w-full h-[70vh] flex items-center justify-center">
+              {selectedImage && (
+                <img
+                  src={selectedImage}
+                  alt={selectedAlt}
+                  className="max-w-full max-h-full object-contain"
+                />
+              )}
+            </div>
+            <div className="w-full pt-4 pb-2 text-center">
+              <Button
+                asChild
+                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
+              >
+                <a
+                  href="https://wa.me/5528999424798?text=Olá! Gostaria de saber mais sobre este produto."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircle className="mr-2 h-4 w-4" />
+                  Para saber mais, clique aqui
+                </a>
+              </Button>
+            </div>
           </div>
         </DialogContent>
       </Dialog>
