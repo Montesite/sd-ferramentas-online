@@ -1,4 +1,5 @@
 import { Mail, Instagram, MapPin, Clock } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => {
   return (
@@ -7,7 +8,10 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Sobre */}
           <div>
-            <h3 className="text-lg font-bold mb-4">SD FERRAMENTAS</h3>
+            <div className="flex items-center gap-3 mb-4">
+              <img src={logo} alt="SD FERRAMENTAS" className="h-12 w-auto" />
+              <h3 className="text-lg font-bold">SD FERRAMENTAS</h3>
+            </div>
             <p className="text-sm mb-4">
               SD te dá segurança e objetividade na execução
             </p>
