@@ -7,7 +7,7 @@ const Footer = () => {
           {/* Sobre */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src={logo} alt="SD FERRAMENTAS" className="h-22 w-auto" />
+              <img src={logo} alt="SD FERRAMENTAS" className="h-16 w-auto" />
               <h3 className="text-lg font-bold">SD FERRAMENTAS</h3>
             </div>
             <p className="text-sm mb-4">
