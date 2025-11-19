@@ -27,6 +27,9 @@ const Header = () => {
     label: "Produtos",
     id: "products"
   }, {
+    label: "Galeria",
+    id: "galeria"
+  }, {
     label: "Contato",
     id: "contact"
   }];
