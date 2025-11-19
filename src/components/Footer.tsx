@@ -2,7 +2,7 @@ import { Mail, Instagram, MapPin, Clock } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-secondary text-secondary-foreground">
+    <footer className="bg-primary text-primary-foreground">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Sobre */}
@@ -18,22 +18,22 @@ const Footer = () => {
             <h3 className="text-lg font-bold mb-4">Links rápidos</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#inicio" className="hover:text-primary transition-colors">
+                <a href="#inicio" className="hover:opacity-80 transition-opacity">
                   Início
                 </a>
               </li>
               <li>
-                <a href="#sobre" className="hover:text-primary transition-colors">
+                <a href="#sobre" className="hover:opacity-80 transition-opacity">
                   Sobre
                 </a>
               </li>
               <li>
-                <a href="#produtos" className="hover:text-primary transition-colors">
+                <a href="#produtos" className="hover:opacity-80 transition-opacity">
                   Produtos
                 </a>
               </li>
               <li>
-                <a href="#contato" className="hover:text-primary transition-colors">
+                <a href="#contato" className="hover:opacity-80 transition-opacity">
                   Contato
                 </a>
               </li>
@@ -46,7 +46,7 @@ const Footer = () => {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2">
                 <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <a href="mailto:taynanaragao6@gmail.com" className="hover:text-primary transition-colors">
+                <a href="mailto:taynanaragao6@gmail.com" className="hover:opacity-80 transition-opacity">
                   taynanaragao6@gmail.com
                 </a>
               </li>
@@ -64,7 +64,7 @@ const Footer = () => {
                   href="https://www.instagram.com/sdferramentas?igsh=MXdtaTdybjJnNW5keA%3D%3D&utm_source=qr" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="hover:text-primary transition-colors"
+                  className="hover:opacity-80 transition-opacity"
                 >
                   @sdferramentas
                 </a>
@@ -74,7 +74,7 @@ const Footer = () => {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-border/20 mt-8 pt-8 text-center text-sm">
+        <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center text-sm">
           <p>&copy; {new Date().getFullYear()} SD FERRAMENTAS. Todos os direitos reservados.</p>
         </div>
       </div>
