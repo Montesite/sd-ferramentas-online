@@ -28,7 +28,9 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center max-w-4xl mx-auto animate-fade-in">
           <div className="mb-8 flex justify-center">
-            <img src={logo} alt="SD FERRAMENTAS - Logo" className="w-48 md:w-64 h-auto animate-scale-in" />
+            <div className="bg-white/20 rounded-full p-6 md:p-8 backdrop-blur-sm">
+              <img src={logo} alt="SD FERRAMENTAS - Logo" className="w-48 md:w-64 h-auto animate-scale-in" />
+            </div>
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
