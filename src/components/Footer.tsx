@@ -1,15 +1,13 @@
 import { Mail, Instagram, MapPin, Clock } from "lucide-react";
 import logo from "@/assets/logo.png";
-
 const Footer = () => {
-  return (
-    <footer className="bg-primary text-primary-foreground">
+  return <footer className="bg-primary text-primary-foreground">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Sobre */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src={logo} alt="SD FERRAMENTAS" className="h-12 w-auto" />
+              <img src={logo} alt="SD FERRAMENTAS" className="h-22 w-auto" />
               <h3 className="text-lg font-bold">SD FERRAMENTAS</h3>
             </div>
             <p className="text-sm mb-4">
@@ -64,12 +62,7 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-2">
                 <Instagram className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <a 
-                  href="https://www.instagram.com/sdferramentas?igsh=MXdtaTdybjJnNW5keA%3D%3D&utm_source=qr" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="hover:opacity-80 transition-opacity"
-                >
+                <a href="https://www.instagram.com/sdferramentas?igsh=MXdtaTdybjJnNW5keA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
                   @sdferramentas
                 </a>
               </li>
@@ -82,8 +75,6 @@ const Footer = () => {
           <p>&copy; {new Date().getFullYear()} SD FERRAMENTAS. Todos os direitos reservados.</p>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
-
 export default Footer;
