@@ -24,6 +24,8 @@ import parafusadeiraStanley from "@/assets/products/parafusadeira-stanley.webp";
 import serraMarmoreBosch from "@/assets/products/serra-marmore-bosch.webp";
 import serraCircularStanley from "@/assets/products/serra-circular-stanley.webp";
 import serraMarmoreDewalt from "@/assets/products/serra-marmore-dewalt.webp";
+import serraMarmoreStanley from "@/assets/products/serra-marmore-stanley.webp";
+import serraMarmoreMakita from "@/assets/products/serra-marmore-makita.jpg";
 
 const products = [
   { id: 1, image: marteleteBosch, alt: "Martelete Bosch 127V" },
@@ -36,6 +38,8 @@ const products = [
   { id: 8, image: serraMarmoreBosch, alt: "Serra mármore Bosch 127V" },
   { id: 9, image: serraCircularStanley, alt: "Serra circular Stanley 127V" },
   { id: 10, image: serraMarmoreDewalt, alt: "Serra mármore Dewalt 127V" },
+  { id: 11, image: serraMarmoreStanley, alt: "Serra mármore Stanley 127V" },
+  { id: 12, image: serraMarmoreMakita, alt: "Serra mármore Makita 127V" },
 ];
 
 const Gallery = () => {
